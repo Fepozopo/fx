@@ -22,8 +22,7 @@
       "*": "allow",
       "git add *": "deny",
       "git commit *": "deny",
-      "git push *": "deny",
-      "rm *": "ask"
+      "git push *": "deny"
     }
   }
 }
