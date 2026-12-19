@@ -17,7 +17,6 @@
   "permission_mode": "ask",
   "permission": {
     "*": "allow",
-    "delete_file": { "*": "ask" },
     "bash": {
       "*": "allow",
       "git add *": "deny",
